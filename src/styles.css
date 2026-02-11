@@ -1,1 +1,46 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  /* --- Default (Light) Theme Variables --- */
+  --primary-green: #2ecc71;
+  --bg-body: #f8f9fa;       /* Light Grey Background */
+  --bg-card: #ffffff;       /* White Cards */
+  --bg-header: #ffffff;     /* White Header */
+  --text-main: #2c3e50;     /* Dark Blue-Grey Text */
+  --text-muted: #7f8c8d;    /* Grey Text */
+  --border-color: #eeeeee;
+  --input-bg: #ffffff;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Dark Theme Overrides --- */
+[data-theme="dark"] {
+  --primary-green: #2ecc71; /* Keep brand color same */
+  --bg-body: #0f172a;       /* Deep Navy/Black Background */
+  --bg-card: #1e293b;       /* Lighter Navy for cards */
+  --bg-header: #1e293b;     /* Header matches cards */
+  --text-main: #f1f5f9;     /* White Text */
+  --text-muted: #94a3b8;    /* Light Grey Text */
+  --border-color: #334155;  /* Dark Blue Borders */
+  --input-bg: #0f172a;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* --- CRITICAL: Apply to Global Body --- */
+body {
+  background-color: var(--bg-body); /* This makes the whole page change */
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Optional: Scrollbar styling for dark mode */
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 10px;
+}
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 5px;
+}

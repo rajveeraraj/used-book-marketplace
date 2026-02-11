@@ -1,0 +1,233 @@
+/* --- Footer Container --- */
+.main-footer {
+  background: white;
+  padding: 4rem 2rem 1rem; /* Top padding for space, bottom for copyright */
+  border-top: 1px solid #eee;
+  font-family: 'Poppins', sans-serif;
+  margin-top: auto; /* Pushes footer to bottom if page content is short */
+}
+
+/* --- Main Content Grid --- */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto 3rem; /* Space between links and bottom bar */
+  gap: 2rem;
+}
+
+/* --- Brand Section (Left) --- */
+.footer-brand {
+  flex: 1.5;
+  min-width: 280px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2ecc71; /* BookLoop Green */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  color: #7f8c8d; /* Grey text */
+  line-height: 1.6;
+  font-size: 0.95rem;
+  max-width: 320px;
+}
+
+/* --- Link Columns --- */
+.footer-links {
+  flex: 1;
+  min-width: 160px;
+}
+
+.footer-links h4 {
+  color: #2c3e50; /* Dark heading */
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+
+.footer-links a {
+  display: block;
+  color: #7f8c8d;
+  text-decoration: none;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #2ecc71; /* Green on hover */
+  transform: translateX(3px); /* Subtle slide effect */
+}
+
+/* --- Bottom Copyright Bar --- */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #95a5a6;
+  font-size: 0.85rem;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+.socials i {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.socials i:hover {
+  color: #2ecc71;
+}
+
+/* --- Mobile Responsiveness --- */
+@media screen and (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .footer-brand, .footer-links {
+    min-width: 100%;
+    text-align: center;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   6. MOBILE RESPONSIVE STYLES
+   ========================================= */
+@media screen and (max-width: 768px) {
+  
+  /* 1. Fix Header Layout */
+  .main-header {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 15px;
+  }
+
+  /* Stack the nav links neatly */
+  .main-header nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid #f0f0f0;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 10px 0;
+  }
+  
+  .main-header nav a {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* 2. Fix Hero Text Size */
+  .hero-section {
+    padding: 3rem 1.5rem; /* Reduce padding */
+  }
+
+  .hero-content h1 {
+    font-size: 2rem; /* Reduce font size significantly */
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  /* 3. Stack Grids Vertically */
+  .steps-grid {
+    grid-template-columns: 1fr; /* 1 Column */
+  }
+  
+  .dept-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 Columns for Departments (looks better) */
+  }
+
+  .books-grid {
+    justify-content: center;
+  }
+
+  /* 4. Footer Adjustments */
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-brand p {
+    margin: 1rem auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Very Small Screens (iPhone SE etc) */
+@media screen and (max-width: 480px) {
+  .dept-grid {
+    grid-template-columns: 1fr; /* 1 Column for tiny screens */
+  }
+  
+  .hero-content h1 {
+    font-size: 1.75rem;
+  }
+  
+  /* Make search bar stack if you are using the Search Component styles I gave earlier */
+  .search-container {
+    flex-direction: column;
+  }
+  
+  .btn-search {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+.logo-text {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-left: 15px;
+}
+
+.text-dark {
+    color: #001a33;
+}
+
+.text-green {
+    color: #01c180;
+}

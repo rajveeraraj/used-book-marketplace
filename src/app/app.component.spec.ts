@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'used-book-marketplace' title`, () => {
+  it(`should have the 'BookLoop' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('used-book-marketplace');
+    expect(app.title).toEqual('BookLoop');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, used-book-marketplace');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, BookLoop');
   });
 });

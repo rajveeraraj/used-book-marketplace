@@ -1,0 +1,30 @@
+<div class="book-card">
+  <span class="badge" 
+    [ngClass]="{
+      'badge-green': book.condition === 'Like New',
+      'badge-teal': book.condition === 'Good',
+      'badge-orange': book.condition === 'Fair'
+    }">
+    {{ book.condition }}
+  </span>
+
+  <div class="card-image">
+    <img [src]="book.image" [alt]="book.title" appImageFallback>
+  </div>
+
+  <div class="card-body">
+    <h3>{{ book.title | truncate:25 }}</h3>
+    <p class="author">{{ book.author }}</p>
+    
+    <div class="price-row">
+      <span class="price">{{ book.price | currencyFormat }}</span>
+      <span class="original-price" *ngIf="book.originalPrice">
+        {{ book.originalPrice | currencyFormat }}
+      </span>
+    </div>
+    
+    <div class="seller-info">
+      <i class="fas fa-user-circle"></i> Sold by {{ book.sellerName }}
+    </div>
+  </div>
+</div>

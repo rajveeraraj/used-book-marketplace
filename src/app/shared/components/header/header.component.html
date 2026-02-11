@@ -1,0 +1,29 @@
+<header class="main-header">
+    <div class="logo">
+        <!-- <i class="fas fa-infinity"></i> -->
+        <div class="logo-text">
+            <span class="text-dark">Book</span><span class="text-green">Loop</span>
+        </div>
+    </div>
+
+    <nav class="desktop-nav">
+        <a routerLink="/home" routerLinkActive="active">Browse Books</a>
+        <a routerLink="/books/sell" routerLinkActive="active">Sell Textbooks</a>
+        <a routerLink="/how-it-works" routerLinkActive="active">How it Works</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button class="theme-toggle" (click)="toggleTheme()"
+            [attr.aria-label]="isDarkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'">
+            <i class="fas" [ngClass]="isDarkMode ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
+
+        <button class="btn-login" routerLink="/auth/login">Login / Register</button>
+
+        <!-- <div class="cart-wrapper">
+            <i class="fas fa-shopping-cart cart-icon"></i>
+            <span class="cart-badge">0</span>
+        </div> -->
+    </div>
+</header>

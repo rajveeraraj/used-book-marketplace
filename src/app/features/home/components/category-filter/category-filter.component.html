@@ -1,0 +1,8 @@
+<div class="quick-browse">
+  <span class="label">QUICK BROWSE</span>
+  <div class="chips-row">
+    <button *ngFor="let cat of categories" class="chip">
+      <i [class]="cat.icon"></i> {{ cat.name }}
+    </button>
+  </div>
+</div>

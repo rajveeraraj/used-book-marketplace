@@ -1,0 +1,69 @@
+<div class="home-wrapper">
+  
+  <app-header></app-header>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>Save money on your next semester.</h1>
+      <p>Buy used textbooks directly from seniors at your university. Save up to 60% on retail prices.</p>
+      
+      <app-search-bar></app-search-bar>
+    </div>
+  </section>
+
+  <main class="container">
+    
+    <app-category-filter></app-category-filter>
+
+    <section class="section-block">
+      <app-featured-books></app-featured-books>
+    </section>
+
+    <section class="section-block">
+      <h2>Browse by Department</h2>
+      <div class="dept-grid">
+        <div class="dept-card" *ngFor="let dept of departments">
+          <div class="icon-circle">
+            <i [class]="dept.icon"></i>
+          </div>
+          <h3>{{ dept.name }}</h3>
+          <p>{{ dept.listings }} Listings</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <h2>How BookLoop Works</h2>
+      <p class="subtitle">Buying used textbooks has never been easier or safer.</p>
+      
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-icon green-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3>1. Find Your Book</h3>
+          <p>Search by ISBN, title, or course code to find exactly what you need.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-icon teal-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>2. Connect with Seniors</h3>
+          <p>Chat directly with sellers on campus to arrange a safe meetup.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-icon dark-green-icon">
+            <i class="fas fa-piggy-bank"></i>
+          </div>
+          <h3>3. Save Money</h3>
+          <p>Pay a fraction of the bookstore price and get your books instantly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <app-footer></app-footer>
+
+</div>

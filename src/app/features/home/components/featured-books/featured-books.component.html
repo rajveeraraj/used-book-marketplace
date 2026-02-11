@@ -1,0 +1,36 @@
+<div class="section-header">
+  <h2>Fresh Arrivals</h2>
+  <a href="#" class="view-all">View All</a>
+</div>
+
+<div class="books-grid">
+  <div class="book-card" *ngFor="let book of books">
+    
+    <!-- <span class="badge" 
+      [ngClass]="{
+        'badge-green': book.condition === 'Like New',
+        'badge-teal': book.condition === 'Good',
+        'badge-orange': book.condition === 'Fair'
+      }">
+      {{ book.condition }}
+    </span> -->
+
+    <div class="card-image">
+      <img [src]="book.image" [alt]="book.title">
+    </div>
+
+    <div class="card-body">
+      <h3>{{ book.title }}</h3>
+      <p class="author">{{ book.author }}</p>
+      
+      <div class="price-row">
+        <span class="price">${{ book.price }}</span>
+        <span class="original-price">${{ book.originalPrice }}</span>
+      </div>
+      
+      <div class="seller-info">
+        <i class="fas fa-user-circle"></i> Sold by {{ book.sellerName }}
+      </div>
+    </div>
+  </div>
+</div>

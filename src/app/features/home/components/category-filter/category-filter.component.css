@@ -1,0 +1,44 @@
+.quick-browse {
+  margin: 2rem 0;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #7f8c8d;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.chip {
+  background: white;
+  border: 1px solid #eee;
+  padding: 10px 20px;
+  border-radius: 50px;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.chip i {
+  color: #2ecc71;
+}
+
+.chip:hover {
+  border-color: #2ecc71;
+  box-shadow: 0 4px 10px rgba(46, 204, 113, 0.15);
+  transform: translateY(-2px);
+}

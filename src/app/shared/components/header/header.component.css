@@ -1,0 +1,204 @@
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-left: 15px;
+}
+
+.text-dark {
+    color: #001a33;
+}
+
+.text-green {
+    color: #01c180;
+}
+
+/* =========================================
+   1. GLOBAL HEADER STYLES (Desktop)
+   ========================================= */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg-header); /* Variable for Dark/Light mode */
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+/* --- Logo --- */
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary-green);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  white-space: nowrap; /* Prevents logo from wrapping */
+}
+
+/* --- Navigation Links --- */
+.desktop-nav {
+  display: flex;
+  align-items: center;
+}
+
+.desktop-nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--text-main); /* Theme text color */
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.desktop-nav a:hover, .desktop-nav a.active {
+  color: var(--primary-green);
+}
+
+/* --- Actions (Right Side) --- */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+}
+
+.theme-toggle:hover {
+  background-color: var(--bg-body);
+  border-color: var(--primary-green);
+  color: var(--primary-green);
+}
+
+/* Login Button */
+.btn-login {
+  background-color: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-login:hover {
+  background-color: #27ae60;
+}
+
+/* Cart Icon */
+.cart-wrapper {
+  position: relative;
+  cursor: pointer;
+  color: var(--primary-green);
+  padding: 5px;
+}
+
+.cart-icon {
+  font-size: 1.2rem;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -2px;
+  right: -5px;
+  background: #e74c3c;
+  color: white;
+  font-size: 0.7rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+
+/* =========================================
+   2. MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+  
+  /* Stack the Layout: Top Row (Logo + Actions), Bottom Row (Nav) */
+  .main-header {
+    flex-wrap: wrap; 
+    padding: 0.8rem 1rem;
+    gap: 10px;
+  }
+
+  /* Keep Logo on the Left */
+  .logo {
+    font-size: 1.3rem;
+    flex: 1; /* Pushes actions to the right */
+  }
+
+  /* Ensure Actions (Toggle, Login, Cart) stay in one line on top */
+  .header-actions {
+    gap: 10px;
+  }
+
+  /* Make Login button smaller on mobile */
+  .btn-login {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+
+  /* Slightly smaller theme toggle */
+  .theme-toggle {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  /* --- Navigation Stacking --- */
+  /* Push nav to a new line below Logo & Actions */
+  .desktop-nav {
+    order: 3; /* Forces it to the bottom */
+    width: 100%;
+    justify-content: center;
+    border-top: 1px solid var(--border-color);
+    padding-top: 10px;
+    margin-top: 5px;
+    gap: 10px;
+  }
+
+  .desktop-nav a {
+    margin: 0 8px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Very Small Screens (e.g. iPhone SE) */
+@media screen and (max-width: 400px) {
+  /* Hide "How it Works" or less important links if needed, 
+     or just let them wrap naturally */
+  .desktop-nav {
+    flex-wrap: wrap;
+  }
+  
+  .btn-login {
+    /* Optional: Hide text " / Register" to save space */
+    font-size: 0.8rem;
+  }
+}

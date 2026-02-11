@@ -1,0 +1,71 @@
+<div class="page-background">
+
+    <div class="login-container">
+        <div class="login-card">
+
+            <div class="icon-header">
+                <!-- logo here -->
+                <div class="logo-small">
+                    <div class="logo-text">
+                        <span class="text-dark">Book</span><span class="text-green">Loop</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Log in to BookLoop to turn old textbooks into cash.</p>
+
+            <form (ngSubmit)="onSubmit()">
+                <!-- <form [formGroup]="loginForm" (ngSubmit)="onSubmit()"> -->
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope input-icon"></i>
+                        <input type="email" id="email" formControlName="email" placeholder="student@university.edu"
+                            [class.error-border]="f['email'].invalid && f['email'].touched">
+                    </div>
+                    <small class="error-text" *ngIf="f['email'].invalid && f['email'].touched">
+                        Please enter a valid email.
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input [type]="showPassword ? 'text' : 'password'" id="password" formControlName="password"
+                            placeholder="Enter your password"
+                            [class.error-border]="f['password'].invalid && f['password'].touched">
+                        <i class="fas" [class.fa-eye]="showPassword" [class.fa-eye-slash]="!showPassword"
+                            class="toggle-password" (click)="togglePasswordVisibility()">
+                        </i>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <label class="checkbox-container">
+                        <input type="checkbox" formControlName="rememberMe"> Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn-signin">
+                    Sign In
+                </button>
+
+                <div class="divider">
+                    <span>Or</span>
+                </div>
+
+                <div class="signup-prompt">
+                    Don't have an account? <a routerLink="/auth/register">Sign up now</a>
+                </div>
+            </form>
+        </div>
+
+        <div class="secure-badge">
+            <i class="fas fa-shield-alt"></i> SECURE CONNECTION
+        </div>
+    </div>
+</div>
